@@ -1,0 +1,5 @@
+ Library	Version
+fastapi  0.136.0
+pydantic  2.13.2
+scikit-learn  1.8.0
+pytest  9.2.0

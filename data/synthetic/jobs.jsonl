@@ -1,0 +1,60 @@
+{"job_id": "J1", "title": "Machine Learning Engineer", "required_skills": ["Deep Learning", "TensorFlow", "Django"], "preferred_skills": ["REST API", "NumPy"], "created_at": "2026-07-31"}
+{"job_id": "J2", "title": "Technical Writer", "required_skills": ["aws", "Flask", "GraphQL"], "preferred_skills": ["Angular", "Vue3"], "created_at": "2026-07-03"}
+{"job_id": "J3", "title": "Database Administrator", "required_skills": ["html", "Google Cloud", "Agile"], "preferred_skills": ["Jenkins", "JavaScript"], "created_at": "2026-07-22"}
+{"job_id": "J4", "title": "BI Analyst", "required_skills": ["ReactJS", "Computer Vision", "Vue3"], "preferred_skills": ["Node.js", "Django"], "created_at": "2026-07-27"}
+{"job_id": "J5", "title": "System Administrator", "required_skills": ["NodeJS", "GitHub", "javascript "], "preferred_skills": ["Tableau", "Deep Learning"], "created_at": "2026-07-22"}
+{"job_id": "J6", "title": "Site Reliability Engineer", "required_skills": ["sql", "GitHub", "Redis"], "preferred_skills": ["Docker", "SQL"], "created_at": "2026-07-18"}
+{"job_id": "J7", "title": "DevOps Engineer", "required_skills": ["TensorFlow", "K8s", "Flask"], "preferred_skills": ["NLP", "GitHub"], "created_at": "2026-07-15"}
+{"job_id": "J8", "title": "Technical Writer", "required_skills": ["Redis", "Computer Vision", "Google Cloud"], "preferred_skills": ["Jenkins", "Excel"], "created_at": "2026-07-31"}
+{"job_id": "J9", "title": "Node.js Developer", "required_skills": ["FastAPI", "Angular", "MySQL"], "preferred_skills": ["JS", "AWS"], "created_at": "2026-07-28"}
+{"job_id": "J10", "title": "Systems Analyst", "required_skills": ["CSS", "CI/CD", "React"], "preferred_skills": ["Redis", "PHP"], "created_at": "2026-07-25"}
+{"job_id": "J11", "title": "Node.js Developer", "required_skills": ["Postgres", "Docker", "Linux"], "preferred_skills": ["Vue.js", "git"], "created_at": "2026-07-03"}
+{"job_id": "J12", "title": "Junior Software Engineer", "required_skills": ["GraphQL", "Docker", "Matplotlib"], "preferred_skills": ["Java", "Excel"], "created_at": "2026-07-02"}
+{"job_id": "J13", "title": "Test Automation Engineer", "required_skills": ["Google Cloud", "NLP", "sql"], "preferred_skills": ["LangChain", "PHP"], "created_at": "2026-07-12"}
+{"job_id": "J14", "title": "Software Engineer", "required_skills": ["Java", "PyTorch", "html"], "preferred_skills": ["Pandas", "Vue.js"], "created_at": "2026-07-05"}
+{"job_id": "J15", "title": "Data Scientist", "required_skills": ["Redis", "K8s", "Angular"], "preferred_skills": ["K8s", "Docker"], "created_at": "2026-07-20"}
+{"job_id": "J16", "title": "AI Engineer", "required_skills": ["PHP", "python ", "MySQL"], "preferred_skills": ["REST API", "Vue3"], "created_at": "2026-07-18"}
+{"job_id": "J17", "title": "Site Reliability Engineer", "required_skills": ["Jenkins", "Git", "css"], "preferred_skills": ["Redis", "sql"], "created_at": "2026-07-10"}
+{"job_id": "J18", "title": "Frontend Developer", "required_skills": ["JS", "sql", "Excel"], "preferred_skills": ["docker ", "C++"], "created_at": "2026-07-04"}
+{"job_id": "J19", "title": "Game Developer", "required_skills": ["Azure", "Figma", "python "], "preferred_skills": ["Linux", "sql"], "created_at": "2026-07-23"}
+{"job_id": "J20", "title": "React Developer", "required_skills": ["scikit-learn", "Git", "Python"], "preferred_skills": ["Machine Learning", "sql"], "created_at": "2026-07-19"}
+{"job_id": "J21", "title": "Mobile App Developer", "required_skills": ["Django", "PHP", "Jenkins"], "preferred_skills": ["Deep Learning", "C++"], "created_at": "2026-07-31"}
+{"job_id": "J22", "title": "Graphic Designer", "required_skills": ["Agile", "Google Cloud", "python "], "preferred_skills": ["LangChain", "K8s"], "created_at": "2026-07-02"}
+{"job_id": "J23", "title": "AI Research Assistant", "required_skills": ["LangChain", "NLP", "MySQL"], "preferred_skills": ["python ", "Machine Learning"], "created_at": "2026-07-26"}
+{"job_id": "J24", "title": "Data Analyst", "required_skills": ["Matplotlib", "sql", "CSS"], "preferred_skills": ["Pandas", "Angular"], "created_at": "2026-07-02"}
+{"job_id": "J25", "title": "Business Analyst", "required_skills": ["Agile", "NumPy", "Express"], "preferred_skills": ["Kubernetes", "AWS"], "created_at": "2026-07-21"}
+{"job_id": "J26", "title": "Java Developer", "required_skills": ["Angular", "C++", "docker "], "preferred_skills": ["JavaScript", "scikit-learn"], "created_at": "2026-07-07"}
+{"job_id": "J27", "title": "Data Scientist", "required_skills": ["FastAPI", "javascript ", "PyTorch"], "preferred_skills": ["TensorFlow", "Linux"], "created_at": "2026-07-13"}
+{"job_id": "J28", "title": "Scrum Master", "required_skills": ["Agile", "K8s", "MySQL"], "preferred_skills": ["JavaScript", "Flask"], "created_at": "2026-07-10"}
+{"job_id": "J29", "title": "Business Analyst", "required_skills": ["JS", "Pandas", "Postgres"], "preferred_skills": ["React", "NLP"], "created_at": "2026-07-14"}
+{"job_id": "J30", "title": "FastAPI Developer", "required_skills": ["Power BI", "GitHub", "LangChain"], "preferred_skills": ["NumPy", "Django"], "created_at": "2026-07-16"}
+{"job_id": "J31", "title": "System Administrator", "required_skills": ["Azure", "NLP", "CI/CD"], "preferred_skills": ["Postgres", "PHP"], "created_at": "2026-07-24"}
+{"job_id": "J32", "title": "Android Developer", "required_skills": ["PHP", "git", "Django"], "preferred_skills": ["Agile", "scikit-learn"], "created_at": "2026-07-11"}
+{"job_id": "J33", "title": "Backend Developer", "required_skills": ["PHP", "Keras", "scikit-learn"], "preferred_skills": ["TensorFlow", "Docker"], "created_at": "2026-07-20"}
+{"job_id": "J34", "title": "IT Support Engineer", "required_skills": ["Git", "NodeJS", "GitHub"], "preferred_skills": ["Matplotlib", "Docker"], "created_at": "2026-07-02"}
+{"job_id": "J35", "title": "Site Reliability Engineer", "required_skills": ["Machine Learning", "git", "MongoDB"], "preferred_skills": ["TypeScript", "C#"], "created_at": "2026-07-22"}
+{"job_id": "J36", "title": "AI Research Assistant", "required_skills": ["Power BI", "Deep Learning", "Linux"], "preferred_skills": ["Node.js", "Java"], "created_at": "2026-07-05"}
+{"job_id": "J37", "title": "Embedded Systems Engineer", "required_skills": ["GitHub", "JavaScript", "ReactJS"], "preferred_skills": ["C++", "sql"], "created_at": "2026-07-25"}
+{"job_id": "J38", "title": "Prompt Engineer", "required_skills": ["Deep Learning", "LangChain", "JavaScript"], "preferred_skills": ["Vue3", "Docker"], "created_at": "2026-07-31"}
+{"job_id": "J39", "title": "Systems Analyst", "required_skills": ["NLP", "GitHub", "C#"], "preferred_skills": ["Angular", "Jenkins"], "created_at": "2026-07-12"}
+{"job_id": "J40", "title": "Test Automation Engineer", "required_skills": ["PyTorch", "MongoDB", " SQL"], "preferred_skills": ["css", "Java"], "created_at": "2026-07-24"}
+{"job_id": "J41", "title": "Java Developer", "required_skills": ["Azure", "CI/CD", "LangChain"], "preferred_skills": ["React", "PostgreSQL"], "created_at": "2026-07-25"}
+{"job_id": "J42", "title": "Cloud Engineer", "required_skills": ["Docker", "REST API", "Redis"], "preferred_skills": ["aws", "FastAPI"], "created_at": "2026-07-04"}
+{"job_id": "J43", "title": "Full Stack Developer", "required_skills": ["C#", "Docker", "Express"], "preferred_skills": ["GitHub", "HTML"], "created_at": "2026-07-26"}
+{"job_id": "J44", "title": "Network Engineer", "required_skills": ["PyTorch", "Matplotlib", "C++"], "preferred_skills": ["Agile", "scikit-learn"], "created_at": "2026-07-29"}
+{"job_id": "J45", "title": "SQL Developer", "required_skills": ["Node.js", "Express", "Deep Learning"], "preferred_skills": ["Linux", "GraphQL"], "created_at": "2026-07-04"}
+{"job_id": "J46", "title": "JavaScript Developer", "required_skills": ["Angular", "sql", "Azure"], "preferred_skills": ["Java", "Deep Learning"], "created_at": "2026-07-18"}
+{"job_id": "J47", "title": "NLP Engineer", "required_skills": ["NLP", "Kubernetes", "ReactJS"], "preferred_skills": ["HTML", "C++"], "created_at": "2026-07-10"}
+{"job_id": "J48", "title": "Test Automation Engineer", "required_skills": ["AWS", "Jenkins", "Tableau"], "preferred_skills": ["Tableau", "C#"], "created_at": "2026-07-05"}
+{"job_id": "J49", "title": "Data Engineer", "required_skills": ["C#", "Docker", "Kubernetes"], "preferred_skills": ["CI/CD", "Matplotlib"], "created_at": "2026-07-05"}
+{"job_id": "J50", "title": "FastAPI Developer", "required_skills": ["Django", "ReactJS", "git"], "preferred_skills": ["Google Cloud", "TypeScript"], "created_at": "2026-07-27"}
+{"job_id": "J51", "title": "Frontend Developer", "required_skills": ["CI/CD", "Vue3", "sklearn"], "preferred_skills": ["NodeJS", "Node.js"], "created_at": "2026-07-11"}
+{"job_id": "J52", "title": "Data Entry Analyst", "required_skills": ["GraphQL", "Matplotlib", "CI/CD"], "preferred_skills": ["Redis", "PHP"], "created_at": "2026-07-09"}
+{"job_id": "J53", "title": "JavaScript Developer", "required_skills": ["MongoDB", "ReactJS", "sklearn"], "preferred_skills": ["Figma", "HTML"], "created_at": "2026-07-17"}
+{"job_id": "J54", "title": "Prompt Engineer", "required_skills": ["NodeJS", "Vue3", "NumPy"], "preferred_skills": ["javascript ", "Java"], "created_at": "2026-07-03"}
+{"job_id": "J55", "title": "Data Scientist", "required_skills": ["PostgreSQL", "fastapi", "Excel"], "preferred_skills": ["Java", "Azure"], "created_at": "2026-07-29"}
+{"job_id": "J56", "title": "AI Research Assistant", "required_skills": ["Agile", "scikit-learn", "sklearn"], "preferred_skills": ["AWS", " SQL"], "created_at": "2026-07-26"}
+{"job_id": "J57", "title": "Project Manager", "required_skills": ["Power BI", "sklearn", "docker "], "preferred_skills": ["C#", "TypeScript"], "created_at": "2026-07-06"}
+{"job_id": "J58", "title": "iOS Developer", "required_skills": ["Excel", "AWS", "Kubernetes"], "preferred_skills": ["fastapi", "NumPy"], "created_at": "2026-07-20"}
+{"job_id": "J59", "title": "React Developer", "required_skills": ["PyTorch", "Matplotlib", "Power BI"], "preferred_skills": ["ReactJS", "NLP"], "created_at": "2026-07-17"}
+{"job_id": "J60", "title": "PHP Developer", "required_skills": ["CSS", "PyTorch", "sql"], "preferred_skills": ["Kubernetes", "React"], "created_at": "2026-07-09"}
